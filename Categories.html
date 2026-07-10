@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+     <header>
+    <div class="logo">BrandShop</div>
+
+    <nav>
+    <ul class="nav-links">
+
+        <li>
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                Home
+            </a>
+        </li>
+
+        <li>
+            <a href="Aboutshop.html">
+                <i class="fa-solid fa-circle-info"></i>
+                About Shop
+            </a>
+        </li>
+
+        <li>
+            <a href="Categories.html">
+                <i class="fa-solid fa-box-open"></i>
+                Categories
+            </a>
+        </li>
+
+        <li>
+            <a href="Contact.html">
+                <i class="fa-solid fa-phone"></i>
+                Contact
+            </a>
+        </li>
+
+    </ul>
+</nav>
+</header>
+
+
+
+<main>
+
+<h1 class="title">Our Products</h1>
+
+<div class="product-grid" id="product-grid"></div>
+
+<section class="cart-section">
+
+    <h2>Shopping Cart</h2>
+
+    <div id="cart-items">
+        No products selected
+    </div>
+
+    <h3>Total: $<span id="total-price">0</span></h3>
+
+    <button id="checkout-btn">
+        Checkout
+    </button>
+
+</section>
+
+</main>
+
+<div class="popup" id="popup">
+
+<div class="popup-content">
+
+    <span id="close">&times;</span>
+
+    <img id="popup-img">
+
+    <h2 id="popup-name"></h2>
+
+    <h3 id="popup-price"></h3>
+
+    <p>
+        High quality electronic product with warranty support.
+    </p>
+
+</div>
+
+</div>
+
+<div class="popup" id="payment-popup">
+
+<div class="popup-content">
+
+    <span id="payment-close">&times;</span>
+
+    <h2>KHQR Payment</h2>
+
+    <img 
+    src="image/khqr.png"
+    alt="KHQR Code"
+    >
+
+    <h3>
+        Total:
+        $<span id="payment-total">0</span>
+    </h3>
+
+</div>
+
+</div>
+
+<footer>
+
+<h2>BrandShop</h2>
+
+<p>Quality Electronics For Every Home</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
